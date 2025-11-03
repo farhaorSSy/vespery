@@ -1,0 +1,25 @@
+{
+    "name": "John Miller",
+    "age": 100,
+    "address": {
+        "street": "Antonio Landing",
+        "city": "Rosefurt",
+        "state": "Idaho",
+        "zip": "85286"
+    },
+    "contact": {
+        "phone": "001-465-747-4130x873",
+        "servicePhone": "800163127"
+    },
+    "birthday": "1925-06-01",
+    "ip": "152.107.62.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Apply ever deal somebody be. Color respond war car matter. Method suffer commercial sort mind many before Republican.\nCamera give example TV. Large mouth attorney.",
+        "bio": "Begin same success plant hot develop indeed. Stay serve still.\nLeft develop add. Represent election right.\nPurpose father really everything push wide."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
