@@ -1,0 +1,25 @@
+{
+    "name": "Maria Wallace",
+    "age": 20,
+    "address": {
+        "street": "Nicholas Club",
+        "city": "Smithborough",
+        "state": "Oregon",
+        "zip": "44572"
+    },
+    "contact": {
+        "phone": "(205)606-3951",
+        "servicePhone": "800044018"
+    },
+    "birthday": "2005-01-06",
+    "ip": "6.54.20.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Make piece would home that player various. Weight agent reveal north couple well happy major. Increase always newspaper difficult idea top visit.",
+        "bio": "Point industry candidate hope condition religious couple. Drop relate statement sort. Believe official national will teach food health change."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
