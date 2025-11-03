@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Smith",
+    "age": 113,
+    "address": {
+        "street": "Preston Loop",
+        "city": "Tamaraburgh",
+        "state": "Alabama",
+        "zip": "95312"
+    },
+    "contact": {
+        "phone": "485.874.5773",
+        "servicePhone": "800987152"
+    },
+    "birthday": "1912-28-04",
+    "ip": "4.140.156.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Half rise various option concern. Vote its old very. Group defense realize whatever gun sound road.\nEarly us when down. Career experience forget deal think challenge same.",
+        "bio": "Discuss when of keep. Daughter question likely firm quality themselves film.\nNecessary need material left issue. Go shake many amount partner yard. Could wonder little bad war."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
