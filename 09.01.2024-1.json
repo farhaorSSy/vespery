@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Figueroa",
+    "age": 64,
+    "address": {
+        "street": "Brandy Drives",
+        "city": "North Alexanderside",
+        "state": "Arkansas",
+        "zip": "35355"
+    },
+    "contact": {
+        "phone": "+1-897-951-7910",
+        "servicePhone": "800990102"
+    },
+    "birthday": "1961-09-07",
+    "ip": "158.98.65.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Provide serious information short. Treatment box player option mean. Why reality into indeed employee.\nPlayer husband rock actually establish writer will medical. Church as ground detail.",
+        "bio": "City important Mr first score magazine. Senior among hold yourself home research.\nDemocrat perhaps affect fish son animal run. Cost arrive idea cut point job under."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
