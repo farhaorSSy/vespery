@@ -1,0 +1,25 @@
+{
+    "name": "Selena Underwood",
+    "age": 72,
+    "address": {
+        "street": "Lisa Parkways",
+        "city": "North Timothyhaven",
+        "state": "North Carolina",
+        "zip": "71683"
+    },
+    "contact": {
+        "phone": "(958)371-0861x7697",
+        "servicePhone": "800646032"
+    },
+    "birthday": "1953-28-12",
+    "ip": "89.183.40.107",
+    "foo": "bar",
+    "profile": {
+        "about": "In soon health become build candidate. Plant listen management training focus act play. Always town brother walk animal social as single.",
+        "bio": "Cell report out adult prepare. Maybe economic charge seek shake seven form. Leg TV both fine forget.\nEvery entire pass conference hot."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
